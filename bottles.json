@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Pure Spring Water",
+    "brand": "Aquafina",
+    "price": 1.5,
+    "capacity": "500ml",
+    "weight": "520g",
+    "usageDuration": "Single-use (dispose after drinking)",
+    "hotColdUsage": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aquafina_Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Natural Mineral Water",
+    "brand": "Evian",
+    "price": 2.0,
+    "capacity": "750ml",
+    "weight": "780g",
+    "usageDuration": "Single-use (dispose after drinking)",
+    "hotColdUsage": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Evian_Bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Premium Packaged Water",
+    "brand": "Fiji",
+    "price": 2.5,
+    "capacity": "1L",
+    "weight": "1050g",
+    "usageDuration": "Single-use (dispose after drinking)",
+    "hotColdUsage": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Fiji_Water_Bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Alkaline Water",
+    "brand": "Smartwater",
+    "price": 2.2,
+    "capacity": "600ml",
+    "weight": "630g",
+    "usageDuration": "Single-use (dispose after drinking)",
+    "hotColdUsage": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Smartwater_Bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Himalayan Natural Water",
+    "brand": "Kinley",
+    "price": 1.8,
+    "capacity": "1.5L",
+    "weight": "1580g",
+    "usageDuration": "Single-use (dispose after drinking)",
+    "hotColdUsage": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Kinley_Bottle.jpg"
+  }
+]
